@@ -1,0 +1,16 @@
+{
+  "name": "计算机科学概论 · 闯关练习",
+  "short_name": "计概闯关",
+  "description": "先学一点、马上考一点，错题自动回炉的计算机科学概论练习程序",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2f7",
+  "theme_color": "#0f4c81",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
